@@ -1,5 +1,10 @@
 ﻿#include <iostream>
 using namespace std;
+
+double poleKwadratu(double a) {
+    return a * a;
+}
+
 int main()
 {
     int wybor;
